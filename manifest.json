@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Advanced Notes - Full Featured Note Taking App",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Advanced Notes",
+  "start_url": "/",
+  "theme_color": "#4f46e5",
+  "description": "Advanced note-taking app with handwriting support, S-Pen compatibility, reminders, folder organization, and cloud backup features",
+  "id": "joyful-tarsier-7bd7bc.netlify"
+}
